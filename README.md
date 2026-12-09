@@ -205,19 +205,19 @@ After you download github, to save this code and get it ready to edit, follow th
 4. Clone **your fork** to your computer:
 
    ```
-   git clone https://github.com/<YOUR_USERNAME>/AI_Assistant_Website.git
+   git clone https://github.com/<YOUR_USERNAME>/LLM_Assistant_Website.git
    ```
 
 5. Move into project folder using:
 
    ```
-   cd AI_Assistant_Website
+   cd LLM_Assistant_Website
    ```
 
 6. Add the original repository as upstream (so you can pull updates later), using the following commands:
 
    ```bash
-   git remote add upstream https://github.com/atilmansour/AI_Assistant_Website
+   git remote add upstream https://github.com/atilmansour/LLM_Assistant_Website
    git remote -v
    ```
 
@@ -392,7 +392,7 @@ npm start
 ### Terminal 2 (frontend)
 
 ```
-cd AI_Assistant_Website
+cd LLM_Assistant_Website
 npm install
 npm start
 ```
@@ -480,7 +480,7 @@ See [Data and analysis](docs/data-and-analysis.md), example data, and analysis o
 ## Repository Map
 
 ```text
-AI_Assistant_Website/
+LLM_Assistant_Website/
   src/pages/                 experiment templates and admin dashboard
   src/components/            text editor and LLM chat components
   backend/server.js          local Express backend
