@@ -16,7 +16,7 @@ CONFIG YOU WILL EDIT
 | `src/pages/AlwaysVisibleLLM.js`     | Always Visible LLM        |
 | `src/pages/ToggleableLLM.js`        | Toggleable LLM            |
 | `src/pages/ParticipantInitiated.js` | Participant-Initiated LLM |
-| `src/pages/OnlyChat.js`             | Only Chat                 |
+| `src/pages/OnlyLLM.js`             | Only LLM                 |
 
 ## Edit Participant Instructions
 
@@ -52,7 +52,7 @@ Current routes:
 | `/u`           | Always Visible LLM        |
 | `/o`           | Toggleable LLM            |
 | `/b`           | Participant-Initiated LLM |
-| `/a`           | Only Chat                 |
+| `/a`           | Only LLM                 |
 | `/admin/login` | Admin login               |
 | `/admin`       | Admin dashboard           |
 
@@ -71,7 +71,7 @@ Current patterns:
 | Always Visible LLM        | `AVLxxxxxU` |
 | Toggleable LLM            | `TLxxxxxO`  |
 | Participant-Initiated LLM | `PIxxxxxB`  |
-| Only Chat                 | `OCxxxxxA`  |
+| Only LLM                 | `OCxxxxxA`  |
 
 The dashboard derives condition labels from these patterns. If you change them, update:
 

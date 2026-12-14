@@ -1190,7 +1190,7 @@
   },
   {
     "session_id": "OCAYKWSA",
-    "condition": "Only Chat",
+    "condition": "Only LLM",
     "rounds_of_interaction": 8,
     "final_word_count": "-",
     "session_duration": "3m 5s",

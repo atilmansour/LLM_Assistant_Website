@@ -12,7 +12,7 @@ import ParticipantInitiated from "./ParticipantInitiated";
 import ToggleableLLM from "./ToggleableLLM";
 import NoLLM from "./NoLLM";
 import AlwaysVisibleLLM from "./AlwaysVisibleLLM";
-import OnlyChat from "./OnlyChat";
+import OnlyLLM from "./OnlyLLM";
 import AdminLogin from "./admin/AdminLogin";
 import AdminPanel from "./admin/AdminPanel";
 
@@ -39,7 +39,7 @@ const Routes = () => {
         {/*Here is the addition to your web address https//XXXX/u, you may change to your liking*/}
         <Route path="/c" component={NoLLM} />
         {/*Here is the addition to your web address https//XXXX/c, you may change to your liking*/}
-        <Route path="/a" component={OnlyChat} />
+        <Route path="/a" component={OnlyLLM} />
         {/*Here is the addition to your web address https//XXXX/a, you may change to your liking*/}
         <Route exact path="/" component={ThankYou} />{" "}
         {/*Here is the addition to your web address https//XXXX/ */}

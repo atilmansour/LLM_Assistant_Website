@@ -13,7 +13,7 @@ import Button from "../components/Button";
 import Modal from "../components/Modal";
 import "../App.css";
 
-const OnlyChat = () => {
+const OnlyLLM = () => {
   // CONFIG YOU WILL EDIT:
   // Choose provider: "chatgpt" | "claude" | "gemini" | "Groq"
   const LLMProvider = "chatgpt";
@@ -50,7 +50,7 @@ const OnlyChat = () => {
   const [isModalOpen, setModalOpen] = useState(false); // "Are you sure?" modal
   const [isEarlyModalOpen, setEarlyModalOpen] = useState(false); // "Too early to submit" modal
 
-  // canSubmit = time requirement ONLY (chat-only page)
+  // canSubmit = time requirement ONLY (LLM-only page)
   const [canSubmit, setCanSubmit] = useState(false);
 
   // Used to measure time spent on page for "minimum time before submit"
@@ -217,7 +217,7 @@ const OnlyChat = () => {
     return `${minutes}:${seconds}`;
   };
 
-  // Combined eligibility + early-modal message (chat-only => time only)
+  // Combined eligibility + early-modal message (LLM-only => time only)
   useEffect(() => {
     setCanSubmit(canSubmitTime);
 
@@ -275,7 +275,7 @@ const OnlyChat = () => {
       navigatedAwayExplained: navigatedAwayExplained,
 
       messages: messagesLog,
-      // editor removed in chat-only page
+      // editor removed in LLM-only page
     };
 
     sessionStorage.setItem("completionCode", logs.id);
@@ -328,16 +328,16 @@ const OnlyChat = () => {
       {/* Reuse your editor container so it’s the same size as the editor box */}
       <div id="content-container">
         <div id="editor-area" className="full">
-          <div id="text-editor-container" className="chat-only-container">
+          <div id="text-editor-container" className="LLM-only-container">
             <AI_API
               onMessagesSubmit={handleMessages}
               // CONFIG YOU WILL EDIT:
-              // Initial messages shown in the chat.
+              // Initial messages shown in the LLM.
               initialMessages={[
-                "Hello, this is a present message that you can edit in your code in OnlyChat.js (initialMessages).",
+                "Hello, this is a present message that you can edit in your code in OnlyLLM.js (initialMessages).",
                 "This is the second message, you can edit, add more, or delete me.",
               ]}
-              // chat-only page: no editor context
+              // LLM-only page: no editor context
               lastEditedText={""}
               LLMProvider={LLMProvider}
               LLMModel={LLMModel}
@@ -396,4 +396,4 @@ const OnlyChat = () => {
   );
 };
 
-export default OnlyChat;
+export default OnlyLLM;

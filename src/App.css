@@ -577,17 +577,17 @@ button:hover {
 }
 
 /* ================================
-   CHAT-ONLY PAGE (same size as editor)
+   LLM-ONLY PAGE (same size as editor)
    ================================ */
 
 /* Same outer spacing feel as the editor page */
-.chat-only-page {
+.LLM-only-page {
   min-height: 100vh;
   padding: 0; /* keep consistent with your current layout */
 }
 
 /* Make the chat "panel" take the same footprint as #text-editor-container */
-.chat-only-container {
+.LLM-only-container {
   /* match editor-area margins */
   margin-top: 0.7%;
   margin-left: 1%;
@@ -606,7 +606,7 @@ button:hover {
 }
 
 /* Make the chat card look/size like the text editor card */
-.chat-only-container .assistant-inner {
+.LLM-only-container .assistant-inner {
   width: 100%;
   height: 100%;
 
@@ -626,8 +626,8 @@ button:hover {
   transition: none;
 }
 
-/* Ensure the actual chat UI fills the card */
-.chat-only-container #chat-container {
+/* Ensure the actual LLM UI fills the card */
+.LLM-only-container #chat-container {
   height: 100%;
   padding: .08% !important;
   padding-left: 2%;
@@ -635,7 +635,7 @@ button:hover {
 }
 
 /* Ensure messages area grows correctly */
-.chat-only-container #chat-output {
+.LLM-only-container #chat-output {
   flex: 1;
   overflow-y: auto;
 }

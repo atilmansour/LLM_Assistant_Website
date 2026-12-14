@@ -65,7 +65,7 @@ The current project includes five customizable templates. Each template has its 
 | 2     | Always Visible LLM        | `/u` | `AVLxxxxxU`             | Text editor and assistant visible throughout the task.             | It allows examining your DV when LLM assistance is highly available and continuously salient.                                                                                                                                                                                                                                                                                    |
 | 3     | Toggleable LLM            | `/o` | `TLxxxxxO`              | Text editor plus assistant that can be shown/collapsed.            | It allows examining your DV when participants have control over the visibility of the LLM assistant window. Thus, making this template especially useful when studying help-seeking decisions.                                                                                                                                                                                   |
 | 4     | Participant-Initiated LLM | `/b` | `PIxxxxxB`              | Assistant opens only after the participant chooses to activate it. | It allows examining your DV when participants initiate the LLM assistant window rather than being proactively offered, placing greater emphasis on intentional help seeking. Thus, this template may be especially useful when the goal is to examine the threshold for consulting the LLM assistant and the circumstances under which participants decide they need assistance. |
-| 5     | Only Chat                 | `/a` | `OCxxxxxA`              | Chat-only interaction without a separate text editor.              | It allows examining your DV when participants produce their writing only by interacting with the LLM assistant, without an option to independently write in a text editor. Thus, this template may be especially useful when the LLM is not merely a support tool but the primary medium through which text is produced.                                                         |
+| 5     | Only LLM                 | `/a` | `OCxxxxxA`              | LLM-only interaction without a separate text editor.              | It allows examining your DV when participants produce their writing only by interacting with the LLM assistant, without an option to independently write in a text editor. Thus, this template may be especially useful when the LLM is not merely a support tool but the primary medium through which text is produced.                                                         |
 
 ### 1. No LLM / Control
 
@@ -103,11 +103,11 @@ Below is a screenshot of how this mode looks to participants.
 
 Use this template when you want the participant to make an explicit decision to request LLM assistance. It is especially useful for studying thresholds for help-seeking and intentional LLM use.
 
-### 5. Only Chat
+### 5. Only LLM
 
 Below is a screenshot of how this mode looks to participants.
 
-![Only Chat](images/a_Only_Chat.png)
+![Only LLM](images/a_Only_Chat.png)
 
 Use this template when the LLM is the primary production medium rather than a support tool. It supports questions about prompting, delegation, authorship, and text generation through conversational interaction.
 

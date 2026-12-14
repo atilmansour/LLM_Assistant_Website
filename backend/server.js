@@ -270,7 +270,7 @@ function deriveConditionFromId(id = "") {
   if (/^AVL[A-Z0-9]+U$/.test(id)) return "Always Visible LLM";
   if (/^TL[A-Z0-9]+O$/.test(id)) return "Toggleable LLM";
   if (/^PI[A-Z0-9]+B$/.test(id)) return "Participant-Initiated LLM";
-  if (/^OC[A-Z0-9]+A$/.test(id)) return "Only Chat";
+  if (/^OC[A-Z0-9]+A$/.test(id)) return "Only LLM";
   return "";
 }
 

@@ -72,7 +72,7 @@ const CONDITIONS = [
     expectsButtonPressed: true,
   },
   {
-    name: "Only Chat",
+    name: "Only LLM",
     route: "/a",
     idPattern: /^OC[A-Z0-9]{5}A$/,
     hasEditor: false,
@@ -400,7 +400,7 @@ function validateLog(condition, logs, runId) {
     try {
       assert(
         !("editor" in logs),
-        "Chat-only condition should not submit an editor field.",
+        "LLM-only condition should not submit an editor field.",
       );
       pass("no_editor_expected");
     } catch (err) {

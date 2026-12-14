@@ -72,7 +72,7 @@ const CONDITIONS = [
   "Always Visible LLM",
   "Toggleable LLM",
   "Participant-Initiated LLM",
-  "Only Chat",
+  "Only LLM",
 ];
 
 // CONFIG YOU WILL EDIT: Condition colors in the admin dashboard
@@ -103,7 +103,7 @@ const CONDITION_STYLES = {
     color: "#92400e",
     accent: "#d97706",
   },
-  "Only Chat": {
+  "Only LLM": {
     background: "#f3e8ff",
     border: "#d8b4fe",
     color: "#6b21a8",
@@ -164,7 +164,7 @@ function deriveConditionFromId(id = "") {
   if (/^AVL[A-Z0-9]+U$/.test(id)) return "Always Visible LLM";
   if (/^TL[A-Z0-9]+O$/.test(id)) return "Toggleable LLM";
   if (/^PI[A-Z0-9]+B$/.test(id)) return "Participant-Initiated LLM";
-  if (/^OC[A-Z0-9]+A$/.test(id)) return "Only Chat";
+  if (/^OC[A-Z0-9]+A$/.test(id)) return "Only LLM";
   return "";
 }
 

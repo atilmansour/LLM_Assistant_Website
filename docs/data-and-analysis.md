@@ -32,7 +32,7 @@ This lets researchers match platform logs with external survey data.
 | `AVLxxxxxU`  | Always Visible LLM        |
 | `TLxxxxxO`   | Toggleable LLM            |
 | `PIxxxxxB`   | Participant-Initiated LLM |
-| `OCxxxxxA`   | Only Chat                 |
+| `OCxxxxxA`   | Only LLM                 |
 
 ## Main Log Fields
 
